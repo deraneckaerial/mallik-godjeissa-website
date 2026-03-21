@@ -629,7 +629,7 @@ input, textarea, select { font-family: inherit; }
 .counter-label {
   font-size: .8rem;
   font-weight: 600;
-  color: rgba(255,255,255,.55);
+  color: rgba(255,255,255,.65);
   text-transform: uppercase;
   letter-spacing: .06em;
   margin-top: .35rem;
@@ -688,14 +688,13 @@ input, textarea, select { font-family: inherit; }
 }
 .cred-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: .85rem;
   padding: 1rem 1.25rem;
 }
 .cred-item i {
   color: var(--gold);
   font-size: 1.1rem;
-  margin-top: .15rem;
   flex-shrink: 0;
 }
 .cred-item strong { display: block; font-size: .9rem; color: var(--navy); }
@@ -867,7 +866,7 @@ input, textarea, select { font-family: inherit; }
 }
 .i4k-feature {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: .85rem;
 }
 .i4k-feature-icon {
@@ -1336,7 +1335,7 @@ input, textarea, select { font-family: inherit; }
 ══════════════════════════════════════════════════════════════ */
 @media (max-width: 1024px) {
   .about-grid    { grid-template-columns: 1fr; gap: 3rem; }
-  .about-img-frame { max-width: 360px; aspect-ratio: 1/1; margin-inline: auto; }
+  .about-img-frame { max-width: 360px; aspect-ratio: 3/4; margin-inline: auto; }
   .about-image-col { text-align: center; }
 
   .services-grid { grid-template-columns: 1fr; }
@@ -1359,7 +1358,7 @@ input, textarea, select { font-family: inherit; }
     background: var(--navy);
     flex-direction: column;
     align-items: flex-start;
-    padding: 6rem 2rem 3rem;
+    padding: 4.5rem 2rem 3rem;
     gap: 1.75rem;
     transition: right var(--dur-slow) var(--ease);
     box-shadow: -8px 0 32px rgba(0,0,0,.3);
@@ -1488,7 +1487,7 @@ input, textarea, select { font-family: inherit; }
 }
 .vision-divider {
   width: 1px;
-  background: rgba(200,164,74,.25);
+  background: rgba(200,164,74,.4);
   margin: 2rem 0;
 }
 
